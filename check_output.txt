@@ -1,0 +1,7 @@
+4 similarity, diffusion, endpoint signs, 2 mutations passed
+7 similarity, diffusion, endpoint signs, 2 mutations passed
+12 similarity, diffusion, endpoint signs, 2 mutations passed
+2 directions: flux symmetrized; wrong sign rejected
+3 directions: flux symmetrized; wrong sign rejected
+5 directions: flux symmetrized; wrong sign rejected
+diffusion square passed
